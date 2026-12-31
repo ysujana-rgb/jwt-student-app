@@ -3,7 +3,7 @@ import axios from "axios";
 import "./App.css";
  
 //const API = "http://localhost:5000/api";
-const API = "https://jwt-student-app2.onrender.com/api";
+const API = "https://jwt-student-app-eneq.onrender.com/api";
  
 function App() {
     const [username, setUsername] = useState("");
